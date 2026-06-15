@@ -127,7 +127,7 @@ object Version extends scalapb.GeneratedMessageCompanion[com.google.protobuf.com
     var __minor: _root_.scala.Option[_root_.scala.Int] = _root_.scala.None
     var __patch: _root_.scala.Option[_root_.scala.Int] = _root_.scala.None
     var __suffix: _root_.scala.Option[_root_.scala.Predef.String] = _root_.scala.None
-    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder = null
+    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder | _root_.scala.Null = null
     var _done__ = false
     while (!_done__) {
       val _tag__ = _input__.readTag()

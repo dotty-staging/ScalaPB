@@ -83,7 +83,7 @@ object BoolValue extends scalapb.GeneratedMessageCompanion[com.google.protobuf.w
   )
   def parseFrom(`_input__`: _root_.com.google.protobuf.CodedInputStream): com.google.protobuf.wrappers.BoolValue = {
     var __value: _root_.scala.Boolean = false
-    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder = null
+    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder | _root_.scala.Null = null
     var _done__ = false
     while (!_done__) {
       val _tag__ = _input__.readTag()

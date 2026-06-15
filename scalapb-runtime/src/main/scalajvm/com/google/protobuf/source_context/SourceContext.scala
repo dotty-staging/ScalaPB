@@ -83,7 +83,7 @@ object SourceContext extends scalapb.GeneratedMessageCompanion[com.google.protob
   )
   def parseFrom(`_input__`: _root_.com.google.protobuf.CodedInputStream): com.google.protobuf.source_context.SourceContext = {
     var __fileName: _root_.scala.Predef.String = ""
-    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder = null
+    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder | _root_.scala.Null = null
     var _done__ = false
     while (!_done__) {
       val _tag__ = _input__.readTag()

@@ -65,7 +65,7 @@ object PreprocessorOutput extends scalapb.GeneratedMessageCompanion[scalapb.opti
   implicit def messageCompanion: scalapb.GeneratedMessageCompanion[scalapb.options.PreprocessorOutput] = this
   def parseFrom(`_input__`: _root_.com.google.protobuf.CodedInputStream): scalapb.options.PreprocessorOutput = {
     val __optionsByFile: _root_.scala.collection.mutable.Builder[(_root_.scala.Predef.String, scalapb.options.ScalaPbOptions), _root_.scala.collection.immutable.Map[_root_.scala.Predef.String, scalapb.options.ScalaPbOptions]] = _root_.scala.collection.immutable.Map.newBuilder[_root_.scala.Predef.String, scalapb.options.ScalaPbOptions]
-    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder = null
+    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder | _root_.scala.Null = null
     var _done__ = false
     while (!_done__) {
       val _tag__ = _input__.readTag()
@@ -96,11 +96,11 @@ object PreprocessorOutput extends scalapb.GeneratedMessageCompanion[scalapb.opti
   def javaDescriptor: _root_.com.google.protobuf.Descriptors.Descriptor = ScalapbProto.javaDescriptor.getMessageTypes().get(8)
   def scalaDescriptor: _root_.scalapb.descriptors.Descriptor = ScalapbProto.scalaDescriptor.messages(8)
   def messageCompanionForFieldNumber(__number: _root_.scala.Int): _root_.scalapb.GeneratedMessageCompanion[_] = {
-    var __out: _root_.scalapb.GeneratedMessageCompanion[_] = null
+    var __out: _root_.scalapb.GeneratedMessageCompanion[_] | _root_.scala.Null = null
     (__number: @_root_.scala.unchecked) match {
       case 1 => __out = scalapb.options.PreprocessorOutput.OptionsByFileEntry
     }
-    __out
+    __out.asInstanceOf[_root_.scalapb.GeneratedMessageCompanion[_]]
   }
   lazy val nestedMessagesCompanions: Seq[_root_.scalapb.GeneratedMessageCompanion[_ <: _root_.scalapb.GeneratedMessage]] =
     Seq[_root_.scalapb.GeneratedMessageCompanion[_ <: _root_.scalapb.GeneratedMessage]](
@@ -184,7 +184,7 @@ object PreprocessorOutput extends scalapb.GeneratedMessageCompanion[scalapb.opti
     def parseFrom(`_input__`: _root_.com.google.protobuf.CodedInputStream): scalapb.options.PreprocessorOutput.OptionsByFileEntry = {
       var __key: _root_.scala.Option[_root_.scala.Predef.String] = _root_.scala.None
       var __value: _root_.scala.Option[scalapb.options.ScalaPbOptions] = _root_.scala.None
-      var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder = null
+      var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder | _root_.scala.Null = null
       var _done__ = false
       while (!_done__) {
         val _tag__ = _input__.readTag()
@@ -219,11 +219,11 @@ object PreprocessorOutput extends scalapb.GeneratedMessageCompanion[scalapb.opti
     def javaDescriptor: _root_.com.google.protobuf.Descriptors.Descriptor = scalapb.options.PreprocessorOutput.javaDescriptor.getNestedTypes().get(0)
     def scalaDescriptor: _root_.scalapb.descriptors.Descriptor = scalapb.options.PreprocessorOutput.scalaDescriptor.nestedMessages(0)
     def messageCompanionForFieldNumber(__number: _root_.scala.Int): _root_.scalapb.GeneratedMessageCompanion[_] = {
-      var __out: _root_.scalapb.GeneratedMessageCompanion[_] = null
+      var __out: _root_.scalapb.GeneratedMessageCompanion[_] | _root_.scala.Null = null
       (__number: @_root_.scala.unchecked) match {
         case 2 => __out = scalapb.options.ScalaPbOptions
       }
-      __out
+      __out.asInstanceOf[_root_.scalapb.GeneratedMessageCompanion[_]]
     }
     lazy val nestedMessagesCompanions: Seq[_root_.scalapb.GeneratedMessageCompanion[_ <: _root_.scalapb.GeneratedMessage]] = Seq.empty
     def enumCompanionForFieldNumber(__fieldNumber: _root_.scala.Int): _root_.scalapb.GeneratedEnumCompanion[_] = throw new MatchError(__fieldNumber)

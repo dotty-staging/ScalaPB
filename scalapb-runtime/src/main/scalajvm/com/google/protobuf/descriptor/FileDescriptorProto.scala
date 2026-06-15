@@ -301,7 +301,7 @@ object FileDescriptorProto extends scalapb.GeneratedMessageCompanion[com.google.
     var __options: _root_.scala.Option[com.google.protobuf.descriptor.FileOptions] = _root_.scala.None
     var __sourceCodeInfo: _root_.scala.Option[com.google.protobuf.descriptor.SourceCodeInfo] = _root_.scala.None
     var __syntax: _root_.scala.Option[_root_.scala.Predef.String] = _root_.scala.None
-    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder = null
+    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder | _root_.scala.Null = null
     var _done__ = false
     while (!_done__) {
       val _tag__ = _input__.readTag()
@@ -392,7 +392,7 @@ object FileDescriptorProto extends scalapb.GeneratedMessageCompanion[com.google.
   def javaDescriptor: _root_.com.google.protobuf.Descriptors.Descriptor = DescriptorProtoCompanion.javaDescriptor.getMessageTypes().get(1)
   def scalaDescriptor: _root_.scalapb.descriptors.Descriptor = DescriptorProtoCompanion.scalaDescriptor.messages(1)
   def messageCompanionForFieldNumber(__number: _root_.scala.Int): _root_.scalapb.GeneratedMessageCompanion[_] = {
-    var __out: _root_.scalapb.GeneratedMessageCompanion[_] = null
+    var __out: _root_.scalapb.GeneratedMessageCompanion[_] | _root_.scala.Null = null
     (__number: @_root_.scala.unchecked) match {
       case 4 => __out = com.google.protobuf.descriptor.DescriptorProto
       case 5 => __out = com.google.protobuf.descriptor.EnumDescriptorProto
@@ -401,7 +401,7 @@ object FileDescriptorProto extends scalapb.GeneratedMessageCompanion[com.google.
       case 8 => __out = com.google.protobuf.descriptor.FileOptions
       case 9 => __out = com.google.protobuf.descriptor.SourceCodeInfo
     }
-    __out
+    __out.asInstanceOf[_root_.scalapb.GeneratedMessageCompanion[_]]
   }
   lazy val nestedMessagesCompanions: Seq[_root_.scalapb.GeneratedMessageCompanion[_ <: _root_.scalapb.GeneratedMessage]] = Seq.empty
   def enumCompanionForFieldNumber(__fieldNumber: _root_.scala.Int): _root_.scalapb.GeneratedEnumCompanion[_] = throw new MatchError(__fieldNumber)

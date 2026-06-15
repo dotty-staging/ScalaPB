@@ -133,11 +133,15 @@ private[compiler] class ParseFromGenerator(
             fp.add(s"var __requiredFields$index: _root_.scala.Long = $bn")
           }
         }
-          .print(fields)((fp, f) =>
+          .print(fields) { (fp, f) =>
+            // Under -Yexplicit-nulls a `var x: T = null` is ill-typed; widen the
+            // declared type to admit null. The value is always null-guarded
+            // before use, so flow typing recovers the non-null type.
+            val nullableSuffix = if (f.default == "null") " | _root_.scala.Null" else ""
             fp.add(
-              s"${if (f.isRepeated) "val" else "var"} ${f.name}: ${f.typeName} = ${f.default}"
+              s"${if (f.isRepeated) "val" else "var"} ${f.name}: ${f.typeName}$nullableSuffix = ${f.default}"
             )
-          )
+          }
           .add(s"""var _done__ = false
                   |while (!_done__) {
                   |  val _tag__ = _input__.readTag()

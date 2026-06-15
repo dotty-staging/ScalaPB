@@ -1048,7 +1048,7 @@ class ProtobufGenerator(
     if (messageNumbers.nonEmpty)
       fp.add(signature + "{")
         .indent
-        .add("var __out: _root_.scalapb.GeneratedMessageCompanion[_] = null")
+        .add("var __out: _root_.scalapb.GeneratedMessageCompanion[_] | _root_.scala.Null = null")
         .add("(__number: @_root_.scala.unchecked) match {")
         .indent
         .print(messageNumbers) { case (fp, (f, number)) =>
@@ -1056,7 +1056,10 @@ class ProtobufGenerator(
         }
         .outdent
         .add("}")
-        .add("__out")
+        // `__out` is a null-initialised var (see SI-9111 workaround above), so its
+        // declared type must admit null under -Yexplicit-nulls; cast back at the
+        // return to keep the original (possibly-null) result type and behaviour.
+        .add("__out.asInstanceOf[_root_.scalapb.GeneratedMessageCompanion[_]]")
         .outdent
         .add("}")
     else fp.add(signature + "throw new MatchError(__number)")

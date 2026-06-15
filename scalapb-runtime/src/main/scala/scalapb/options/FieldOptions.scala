@@ -238,7 +238,7 @@ object FieldOptions extends scalapb.GeneratedMessageCompanion[scalapb.options.Fi
     var __noDefaultValueInConstructor: _root_.scala.Option[_root_.scala.Boolean] = _root_.scala.None
     var __noBox: _root_.scala.Option[_root_.scala.Boolean] = _root_.scala.None
     var __required: _root_.scala.Option[_root_.scala.Boolean] = _root_.scala.None
-    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder = null
+    var `_unknownFields__`: _root_.scalapb.UnknownFieldSet.Builder | _root_.scala.Null = null
     var _done__ = false
     while (!_done__) {
       val _tag__ = _input__.readTag()
@@ -309,11 +309,11 @@ object FieldOptions extends scalapb.GeneratedMessageCompanion[scalapb.options.Fi
   def javaDescriptor: _root_.com.google.protobuf.Descriptors.Descriptor = ScalapbProto.javaDescriptor.getMessageTypes().get(3)
   def scalaDescriptor: _root_.scalapb.descriptors.Descriptor = ScalapbProto.scalaDescriptor.messages(3)
   def messageCompanionForFieldNumber(__number: _root_.scala.Int): _root_.scalapb.GeneratedMessageCompanion[_] = {
-    var __out: _root_.scalapb.GeneratedMessageCompanion[_] = null
+    var __out: _root_.scalapb.GeneratedMessageCompanion[_] | _root_.scala.Null = null
     (__number: @_root_.scala.unchecked) match {
       case 8 => __out = scalapb.options.Collection
     }
-    __out
+    __out.asInstanceOf[_root_.scalapb.GeneratedMessageCompanion[_]]
   }
   lazy val nestedMessagesCompanions: Seq[_root_.scalapb.GeneratedMessageCompanion[_ <: _root_.scalapb.GeneratedMessage]] = Seq.empty
   def enumCompanionForFieldNumber(__fieldNumber: _root_.scala.Int): _root_.scalapb.GeneratedEnumCompanion[_] = throw new MatchError(__fieldNumber)
