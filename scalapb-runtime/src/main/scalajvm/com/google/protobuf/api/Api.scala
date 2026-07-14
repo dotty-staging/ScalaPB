@@ -218,7 +218,7 @@ final case class Api(
 }
 
 object Api extends scalapb.GeneratedMessageCompanion[com.google.protobuf.api.Api] with scalapb.JavaProtoSupport[com.google.protobuf.api.Api, com.google.protobuf.Api] {
-  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.api.Api] with scalapb.JavaProtoSupport[com.google.protobuf.api.Api, com.google.protobuf.Api] = this
+  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.api.Api] & scalapb.JavaProtoSupport[com.google.protobuf.api.Api, com.google.protobuf.Api] = this
   def toJavaProto(scalaPbSource: com.google.protobuf.api.Api): com.google.protobuf.Api = {
     val javaPbOut = com.google.protobuf.Api.newBuilder
     javaPbOut.setName(scalaPbSource.name)

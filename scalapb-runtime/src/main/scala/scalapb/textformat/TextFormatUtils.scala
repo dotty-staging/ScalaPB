@@ -74,7 +74,7 @@ private[scalapb] object TextFormatUtils {
 
   def unescapeBytes(
       charString: String
-  ): Either[TextFormatError, ByteString] with Product with Serializable = {
+  ): Either[TextFormatError, ByteString] & Product & Serializable = {
     val input: ByteString = ByteString.copyFromUtf8(charString)
     val result            = mutable.ArrayBuilder.make[Byte]
     result.sizeHint(input.size)

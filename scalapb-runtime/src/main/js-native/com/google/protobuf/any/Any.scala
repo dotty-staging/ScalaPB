@@ -196,7 +196,7 @@ final case class Any(
 }
 
 object Any extends scalapb.GeneratedMessageCompanion[com.google.protobuf.any.Any] with scalapb.AnyCompanionMethods {
-  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.any.Any] with scalapb.AnyCompanionMethods = this
+  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.any.Any] & scalapb.AnyCompanionMethods = this
   def parseFrom(`_input__`: _root_.com.google.protobuf.CodedInputStream): com.google.protobuf.any.Any = {
     var __typeUrl: _root_.scala.Predef.String = ""
     var __value: _root_.com.google.protobuf.ByteString = _root_.com.google.protobuf.ByteString.EMPTY

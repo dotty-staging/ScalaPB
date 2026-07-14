@@ -268,7 +268,7 @@ final case class Field(
 }
 
 object Field extends scalapb.GeneratedMessageCompanion[com.google.protobuf.`type`.Field] with scalapb.JavaProtoSupport[com.google.protobuf.`type`.Field, com.google.protobuf.Field] {
-  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.`type`.Field] with scalapb.JavaProtoSupport[com.google.protobuf.`type`.Field, com.google.protobuf.Field] = this
+  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.`type`.Field] & scalapb.JavaProtoSupport[com.google.protobuf.`type`.Field, com.google.protobuf.Field] = this
   def toJavaProto(scalaPbSource: com.google.protobuf.`type`.Field): com.google.protobuf.Field = {
     val javaPbOut = com.google.protobuf.Field.newBuilder
     javaPbOut.setKindValue(scalaPbSource.kind.value)

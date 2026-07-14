@@ -248,7 +248,7 @@ object SchemaGenerators {
   }
 
   type CompanionWithJavaSupport[A <: GeneratedMessage] =
-    GeneratedMessageCompanion[A] with JavaProtoSupport[A, _]
+    GeneratedMessageCompanion[A] & JavaProtoSupport[A, _]
 
   case class CompiledSchema(rootNode: RootNode, rootDir: File) {
     lazy val classLoader =

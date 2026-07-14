@@ -36,7 +36,7 @@ object CompatLensImplicits {
   }
 
   /** Implicit that adds some syntactic sugar if our lens watches a Set-like collection. */
-  class SetLikeLens[U, A, Coll[A] <: collection.SetLike[A, Coll[A]] with Set[A]](
+  class SetLikeLens[U, A, Coll[A] <: collection.SetLike[A, Coll[A]] & Set[A]](
       val lens: Lens[U, Coll[A]]
   ) extends AnyVal {
     type CBF = collection.generic.CanBuildFrom[Coll[A], A, Coll[A]]
@@ -64,7 +64,7 @@ trait CompatLensImplicits {
   ) =
     new SeqLikeLens[U, A, Coll](lens)
 
-  implicit def SetLikeLens[U, A, Coll[A] <: collection.SetLike[A, Coll[A]] with Set[A]](
+  implicit def SetLikeLens[U, A, Coll[A] <: collection.SetLike[A, Coll[A]] & Set[A]](
       lens: Lens[U, Coll[A]]
   ) = new SetLikeLens[U, A, Coll](lens)
 }

@@ -196,7 +196,7 @@ final case class Any(
 }
 
 object Any extends scalapb.GeneratedMessageCompanion[com.google.protobuf.any.Any] with scalapb.JavaProtoSupport[com.google.protobuf.any.Any, com.google.protobuf.Any] with scalapb.AnyCompanionMethods {
-  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.any.Any] with scalapb.JavaProtoSupport[com.google.protobuf.any.Any, com.google.protobuf.Any] with scalapb.AnyCompanionMethods = this
+  implicit def messageCompanion: scalapb.GeneratedMessageCompanion[com.google.protobuf.any.Any] & scalapb.JavaProtoSupport[com.google.protobuf.any.Any, com.google.protobuf.Any] & scalapb.AnyCompanionMethods = this
   def toJavaProto(scalaPbSource: com.google.protobuf.any.Any): com.google.protobuf.Any = {
     val javaPbOut = com.google.protobuf.Any.newBuilder
     javaPbOut.setTypeUrl(scalaPbSource.typeUrl)
